@@ -1,0 +1,1 @@
+An extended class that provides every Utils you need.
