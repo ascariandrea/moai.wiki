@@ -10,11 +10,11 @@ $ git clone git@github.com:ascariandrea/afw-boilerplate.git my-new-project
 and follow the instruction in the boilerplate README file.
 
 ## Components
-* [Activities](./Activities.md)
-* [Fragments](./Fragments.md)
-* [Models](./Models.md)
-* [Utils](./Utils.md)
-* [Views](./Views.md)
+* [Activities](./Activities)
+* [Fragments](./Fragments)
+* [Models](./Models)
+* [Utils](./Utils)
+* [Views](./Views)
 
 
 ## Contributors
