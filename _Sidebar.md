@@ -1,5 +1,3 @@
-# Activities
-
 
 ### Fragments
 * [InjectedFragment](https://github.com/ascariandrea/moai/wiki/InjectedFragment)
